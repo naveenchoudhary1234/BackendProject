@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- logo for website -->
+  <link rel="icon" href="./images/web-logo.png">
+
+  <link rel="stylesheet" href="cartier.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+  <!--font-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville+SC&display=swap" rel="stylesheet">
+
+  <!--Another Font-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+
+  <!-- Fonts  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Glass+Antiqua&display=swap" rel="stylesheet">
+
+  <title>A Legacy Of Luxury - Cartier</title>
+</head>
+
+<body>
+
+  <!-- scroll to top button -->
+  <button id="scrollToTopBtn">Scroll to Top</button>
+
+  <script>
+    const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+
+    window.onscroll = function () {
+      if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+        scrollToTopBtn.style.display = "block";
+      } else {
+        scrollToTopBtn.style.display = "none";
+      }
+    };
+
+    scrollToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+
+
+<header>
+    <div class="logo">
+        <a href="#" class="navbar-brand"><img src="./images/Cartier-logo-F9CF641F69-seeklogo.com.png" alt="logo" class="cartier"></a>
+    </div>
+    <div class="navbar">
+        <input type="checkbox" id="openNav">
+        <label for="openNav" class="openNav" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <ul class="menu">
+            <li style="--item-index: 0"><a href="#sec-classic" class="nav-link text-body">Classics</a></li>
+            <li style="--item-index: 1"><a href="#trinity_aagya" class="nav-link text-body">Trinity</a></li>
+            <li style="--item-index: 1"><a href="../cart.html" class="nav-link text-body">Cart</a></li>
+            <li style="--item-index: 2"><a href="#mappy" class="nav-link text-body">Stores</a></li>
+            <li style="--item-index: 4"><a href="http://localhost:3001/signup" target="_blank" class="nav-link text-body">SignUp</a></li>
+            <li style="--item-index: 5"><a href="http://localhost:3001/login" target="_blank" class="nav-link text-body">Login</a></li>
+            <li style="--item-index: 5"><a href="http://localhost:3001/contact" target="_blank" class="nav-link text-body">Contact us</a></li>
+            <li style="--item-index: 5"><a href="http://localhost:3001/review" target="_blank" class="nav-link text-body">Review Us</a></li>
+
+        </ul>
+    </div>
+</header>
+<script src="nav.js"></script>
+<!-- <link rel="stylesheet" href="cartier.css"> -->
+  <!-- end of nav-bar -->
+
+  <br><br><br><br><br><br>
+
+  <div class="container">
+    <h1 class="text-center"><b class="main-head">CARTIER</b></h1>
+    <p class="text-center"><i class="main-head-desp">A Legacy of Luxury</i></p>
+
+    <br>
+
+    <p class="text-center main-head-desp-description">Cartier, a renowned French luxury brand, has been synonymous with
+      elegance, sophistication,
+      and timeless design for over 175 years.
+      Founded in Paris in 1847, Cartier has captivated the world with its exquisite jewelry, watches, and leather goods.
+      Known for its iconic designs, such as the Love bracelet and the Panthère collection, Cartier's pieces are coveted
+      by celebrities, royalty, and discerning individuals worldwide. The brand's commitment to quality, craftsmanship,
+      and innovation has solidified its position as a leader in the luxury industry. </p>
+  </div>
+  <br><br><br><br><br><br><br><br><br><br>
+  <section class="parallax1">
+    <div class="ptext">
+      <br><br><br><br><br><br>
+      <h4 class="text-right para1t">Timeless <br>Elegance, <br>Luxury Defined</h4>
+    </div>
+  </section>
+
+  <section class="section section-light luxuryValaSection">
+    <br><br>
+    <div class="container">
+      <h1 class="text-center luxury-you-can-feel">Luxury You Can Feel</h1>
+      <br>
+      <a href="https://www.cartier.com/en-us/jewelry/all-collections/"><img src="./images/left.avif" alt=""
+          class="first"></a>
+      <a href="https://www.cartier.com/en-us/watches/collections/"><img src="./images/left2.avif" alt=""
+          class="second"></a>
+      <!-- <p class="text-center luxury-feel">Cartier is renowned for its exquisite jewelry and timepieces, crafted with
+        precious metals, gemstones, and impeccable craftsmanship, embodying luxury and elegance.
+      </p> -->
+      <!-- <br><br><br> -->
+    </div>
+  </section>
+  <section class="parallax2">
+    <div class="ptext">
+      <!-- <h4 class="text-center">Luxury You Can Feel</h4> -->
+    </div>
+  </section>
+
+  <section class="section section-light" id="sec-classic">
+    <br><br>
+    <h2 class="text-center cartier-classic">CARTIER CLASSICS</h2>
+    <p class="text-center"><i class="classic-ignore">classics you can't ignore</i></p>
+
+    <div class="image-slider container-fluid">
+      <div class="slides container-fluid">
+        <div class="slide container-fluid">
+          <a href=""><img src="./images/classic watch.avif" alt="tank_watch" class="p1" height="500px"></a>
+          <h4 class="h4-tank">Tank Must watch</h4>
+          <a href="" class="prod1-p1">
+            <p>Shop</p>
+          </a>
+        </div>
+        <!-- <div class="slide">
+          <a href=""><img src="../images/panthere_necklace.avif" alt="panther_necklace" class="p2"></a>
+          <h4 class="panthere">Panthère de Cartier necklace</h4>
+          <a href="" class="prod1-p2">
+            <p class="panthere_para">Shop</p>
+          </a>
+        </div> -->
+        <div class="slide">
+          <a href=""><img src="./images/decleration.avif" alt="decleration" class="p3"></a>
+          <h4 class="decleration_head">Decleration</h4>
+          <a href="" class="prod1-p3">
+            <p class="decleration_para">Shop</p>
+          </a>
+        </div>
+        <div class="slide">
+          <a href=""><img src="./images/trinity-ring.avif" alt="trinity_ring" class="p4"></a>
+          <h4 class="classic_trinity_ring">Classic Trinity Ring</h4>
+          <a href="" class="prod1-p4">
+            <p class="classic_trinity_para">Shop</p>
+          </a>
+        </div>
+      </div>
+      <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+      <button class="next" onclick="changeSlide(1)">&#10095;</button>
+    </div>
+
+    <br><br>
+    <!-- <div class="container">
+      <a href="" class="shop_classic">
+        <h4 class="text-center shop-classic-cartier-head">Shop Our More <b class="shop-cartier-classic">CARTIER
+            CLASSIC</b> Products</h4>
+      </a>
+    </div> -->
+  </section>
+
+
+
+  <script>
+    let currentIndex = 0;
+    const slides = document.querySelectorAll('.slides .slide');
+    const totalSlides = slides.length;
+
+    function showSlide(index) {
+      const offset = -index * 100; // Change the offset based on index
+      document.querySelector('.slides').style.transform = `translateX(${offset}%)`;
+    }
+
+    function changeSlide(direction) {
+      currentIndex += direction;
+
+      if (currentIndex < 0) {
+        currentIndex = totalSlides - 1;
+      } else if (currentIndex >= totalSlides) {
+        currentIndex = 0;
+      }
+
+      showSlide(currentIndex);
+    }
+
+    // Initial display
+    showSlide(currentIndex);
+
+  </script>
+  <section class="parallax3" id="sec-trinity">
+    <div class="ptext">
+    </div>
+  </section>
+
+  <br><br>
+  <div class="container-fluid" id="trinity_aagya">
+    <a href="" class="trinity-a">
+      <h2 class="text-center trinity-100years container-fluid target=" _blank" id="trinity_aaja">TRINITY: 100 YEARS OF
+        AN ICON</h2>
+    </a>
+    <h4 class="text-center sub-head">THE ANNIVERSARY OF AN ICON</h4>
+    <br><br>
+    <video autoplay loop muted plays-inline src="./images/trinity-video.mp4" class="trinity-video"></video>
+    <br><br>
+    <p class="text-center para-trinity">Trinity's 100th anniversary celebrates all forms of love: family, friends,
+      infinite, indefinite. Cartier Global Ambassadors Paul Mescal, JISOO, Yara Shahidi, Jackson Wang and Labrinth
+      embody the universal message of these symbolic three rings, full of meaning and emotion.</p>
+    <br><br>
+  </div>
+  <script>
+  fetch('/products')
+    .then(response => response.json())
+    .then(products => {
+      const productContainer = document.getElementById('product-container');
+      productContainer.innerHTML = ''; // Clear existing content
+      for (const [name, price] of Object.entries(products)) {
+        const productDiv = document.createElement('div');
+        productDiv.innerHTML = `
+          <h3>${name}</h3>
+          <p>Price: $${price}</p>
+        `;
+        productContainer.appendChild(productDiv);
+      }
+    })
+    .catch(err => console.error('Error fetching products:', err));
+</script>
+<div id="product-container"></div>
+  <div class="container-fluid bg-light">
+    <br><br>
+    <a href="" class="discover-trinity">
+      <h4 class="text-center trinity-head">Discover the Trinity Collection</h4>
+    </a>
+    <br><br>
+    <div class="container">
+      <div class="row trinity-images">
+        <div class="col-md-3">
+          <a href=""><img src="./images/rings.avif" alt="Juste Un Clou Earrings" class="t1"></a>
+          <a href="" class="prod1-head" target="_blank">
+            <h4 class="trinity-ring-head">Rings</h4>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href=""><img src="./images/bracelets.avif" alt="Juste Un Clou Necklace" class="t2"></a>
+          <a href="" class="prod1-head" target="_blank">
+            <h4 class="trinity-bracelets-head">Bracelets</h4>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href=""><img src="./images/necklace.avif" alt="Clash de Cartier Bracelet" class="t3"></a>
+          <a href="" class="prod1-head" target="_blank">
+            <h4 class="trinity-necklace-head">Necklace</h4>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href=""><img src="./images/earrings.avif" alt="Juste Un Clou Ring" class="t4"></a>
+          <a href="" class="prod1-head" target="_blank">
+            <h4 class="trinity-earrings-head">Earrings</h4>
+          </a>
+        </div>
+      </div>
+    </div>
+    <br><br>
+  </div>
+
+  <br><br>
+
+
+
+
+
+
+
+  <br><br>
+
+  <div class="container-fluid review-div">
+    <h1 class="text-center review">Reviews</h1>
+    <br><br>
+    <div class="container reviews">
+      <img src="./images/review1.webp" alt="">
+      <img src="./images/review2.jpg" alt="">
+      <img src="./images/review3.jpg" alt="">
+      <img src="./images/review5.jpeg" alt="">
+      <img src="./images/chain-bag.avif" alt="">
+    </div>
+    <br><br><br>
+  </div>
+
+
+  <br><br>
+
+
+  <div class="container-fluid bg-light map-cont">
+    <br><br>
+    <h2 class="text-center stores-head" id="mappy">Stores</h2>
+    <br><br>
+    <iframe class="map-store"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10824.961483817178!2d77.13829973240755!3d28.54338900265113!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1dc92c0c9f93%3A0x192dd9dbe2ccd2e1!2sCartier!5e1!3m2!1sen!2sin!4v1727240995527!5m2!1sen!2sin"
+      width="800" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <br><br><br><br><br>
+  </div>
+
+  <div class="container">
+    <br><br><br><br>
+    <div class="row">
+      <div class="col-sm-12">
+        <div class="content text-center">
+          <h2 class="subs-newletter">SUBSCRIBE TO OUR NEWSLETTER</h2> <br>
+          <div class="input-group">
+            <input type="email" class="form-control" placeholder="Enter your email">
+            <span class="input-group-btn">
+              <button class="btn" type="submit" class="subs-button">Subscribe Now</button>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <br><br><br><br>
+
+  <div class="container-fluid bg-light footer">
+    <img src="./images/cheetah.avif" alt="" class="cheetah mx-auto d-block" id="cheetahKiPhoto">
+    <div class="container-fluid text-center botttom-tag">
+      <ul class="foot-list">
+        <li class="text-center"><a href="" class="foot">Home</a></li>
+        <li class="text-center"><a href="" class="foot">High Jewellery</a></li>
+        <li class="text-center"><a href="" class="foot">Trinity</a></li>
+        <li class="text-center"><a href="" class="foot">Stores</a></li>
+        <li class="text-center"><a href="" class="foot">SignUp</a></li>
+      </ul>
+    </div>
+    <div class="container">
+      <a href="" class="giftj">
+        <p class="text-center gift-head">Gift options</p>
+      </a>
+    </div>
+    <div class="container-fluid social-media">
+      <ul class="media-link">
+        <li class="media"><a href="https://www.instagram.com/cartier/" target="_blank"><svg
+              xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-instagram"
+              viewBox="0 0 16 16">
+              <path
+                d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334" />
+            </svg></a>
+        </li>
+        &nbsp;&nbsp;&nbsp;
+        <li class="media"><a href="https://www.facebook.com/Cartier" target="_blank"><svg
+              xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-facebook"
+              viewBox="0 0 16 16">
+              <path
+                d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951" />
+            </svg>
+        </li>
+        &nbsp;&nbsp;&nbsp;
+        <li class="media"><a href="https://in.pinterest.com/cartier/" target="_blank"><svg
+              xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-pinterest"
+              viewBox="0 0 16 16">
+              <path
+                d="M8 0a8 8 0 0 0-2.915 15.452c-.07-.633-.134-1.606.027-2.297.146-.625.938-3.977.938-3.977s-.239-.479-.239-1.187c0-1.113.645-1.943 1.448-1.943.682 0 1.012.512 1.012 1.127 0 .686-.437 1.712-.663 2.663-.188.796.4 1.446 1.185 1.446 1.422 0 2.515-1.5 2.515-3.664 0-1.915-1.377-3.254-3.342-3.254-2.276 0-3.612 1.707-3.612 3.471 0 .688.265 1.425.595 1.826a.24.24 0 0 1 .056.23c-.061.252-.196.796-.222.907-.035.146-.116.177-.268.107-1-.465-1.624-1.926-1.624-3.1 0-2.523 1.834-4.84 5.286-4.84 2.775 0 4.932 1.977 4.932 4.62 0 2.757-1.739 4.976-4.151 4.976-.811 0-1.573-.421-1.834-.919l-.498 1.902c-.181.695-.669 1.566-.995 2.097A8 8 0 1 0 8 0" />
+            </svg></a></li>
+        &nbsp;&nbsp;&nbsp;
+        <li class="media"><a href="https://x.com/cartier" target="_blank"><svg xmlns="http://www.w3.org/2000/svg"
+              width="25" height="25" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+              <path
+                d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+            </svg></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+  <div class="container-fluid marq">
+    <marquee behavior="scroll" direction="left" scrollamount="12"><a href="" class="marq-a">Grab Flat 10% Discout On The
+        Very First Order</a></marquee>
+  </div>
+
+
+
+
+
+</body>
+
+</html>

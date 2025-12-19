@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup Form</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: 
+        linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url('https://images.unsplash.com/photo-1589674781759-c21c37956a44?auto=format&fit=crop&q=80');
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      min-height: 100vh;
+      color: #F5F5F4;
+    }
+
+    .signup-container {
+      background: rgba(28, 25, 23, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(183, 147, 75, 0.3);
+      animation: slideUp 1s ease-out;
+    }
+
+    .signup-title {
+      background: linear-gradient(45deg, #B7934B, #D4AF37, #B7934B);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      position: relative;
+    }
+
+    .signup-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 25%;
+      width: 50%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #B7934B, transparent);
+    }
+
+    .form-input {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(183, 147, 75, 0.3);
+      color: white;
+      transition: all 0.3s ease;
+    }
+
+    .form-input:focus {
+      border-color: #B7934B;
+      box-shadow: 0 0 15px rgba(183, 147, 75, 0.2);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .form-label {
+      color: #B7934B !important;
+    }
+
+    .submit-btn {
+      background: linear-gradient(45deg, #B7934B, #D4AF37) !important;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(183, 147, 75, 0.4);
+    }
+
+    .luxury-element {
+      position: fixed;
+      pointer-events: none;
+      z-index: -1;
+      opacity: 0.4;
+      animation: float 6s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-20px) rotate(5deg); }
+    }
+
+    @keyframes slideUp {
+      from { 
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to { 
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body class="flex justify-center items-center min-h-screen">
+
+  <!-- Decorative Elements -->
+  <div class="fixed w-full h-full top-0 left-0 pointer-events-none z-[-1]">
+    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&q=80" 
+         class="luxury-element w-32 h-32 top-[10%] right-[15%] rounded-full object-cover">
+    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80" 
+         class="luxury-element w-40 h-40 bottom-[20%] left-[10%] rounded-full object-cover"
+         style="animation-delay: 1s">
+  </div>
+
+  <div class="signup-container p-8 rounded-lg shadow-md w-96">
+    <h2 class="signup-title text-2xl font-bold mb-8 text-center">Create Account</h2>
+    <form action="/submitSignup" method="POST" class="space-y-6">
+      <div>
+        <label for="name" class="form-label block text-sm font-medium mb-2">Name</label>
+        <input 
+          type="text" 
+          id="name" 
+          name="name" 
+          required 
+          class="form-input w-full p-3 rounded-lg"
+          placeholder="Enter your name"
+        >
+      </div>
+
+      <div>
+        <label for="email" class="form-label block text-sm font-medium mb-2">Email</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          required 
+          class="form-input w-full p-3 rounded-lg"
+          placeholder="Enter your email"
+        >
+      </div>
+
+      <div>
+        <label for="password" class="form-label block text-sm font-medium mb-2">Password</label>
+        <input 
+          type="password"
+          id="password" 
+          name="password" 
+          required 
+          class="form-input w-full p-3 rounded-lg"
+          placeholder="Create password"
+        >
+      </div>
+
+      <button type="submit" class="submit-btn w-full p-3 text-white rounded-lg font-semibold mt-4">
+        Sign Up
+      </button>
+  </div>
+
+</body>
+</html>

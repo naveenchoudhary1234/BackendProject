@@ -1,0 +1,16 @@
+Name: Divyanshu Mehta
+Email: divyanshu78u@gmail.com
+Password: $2b$10$eaL46GaLp7vj/Fai8IHoJ.DaXrrpGisHS6E62Grs1PlJ.7OusBvp.
+
+Name: Dhruv
+Email: Dhruv@gmail.com
+Password: $2b$10$dWh/TqNgW6MA9q06N3ZFUO5VkxSNLtIyc6ohYD8NV39OepMbxTGt.
+
+Name: Divyanshumehta
+Email: shantanusinghyo@gmail.com
+Password: $2b$10$mkPIUXb/H0PMlCaf/gd7qeVXSSX.k7YKHZtzifeJBA4R.8E3oAPS2
+
+Name: shantanu
+Email: shantanusinghyo1@gmail.com
+Password: $2b$10$0FBL5lzAGmQnST24aYOp4.dSV2gfIAdId5Cwi94YtWI9yIXjcWxie
+

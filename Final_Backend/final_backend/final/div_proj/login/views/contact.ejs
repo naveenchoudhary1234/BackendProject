@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <!-- Tailwind CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --cartier-gold: #B7934B;
+            --cartier-cream: #F5F5F4;
+        }
+
+        body {
+            background: 
+                linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url('https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            min-height: 100vh;
+            color: var(--cartier-cream);
+        }
+
+        .contact-container {
+            background: rgba(28, 25, 23, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(183, 147, 75, 0.3);
+            animation: slideIn 1s ease-out;
+        }
+
+        .contact-title {
+            background: linear-gradient(45deg, #B7934B, #D4AF37, #B7934B);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            position: relative;
+        }
+
+        .contact-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 25%;
+            width: 50%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #B7934B, transparent);
+        }
+
+        .form-input {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(183, 147, 75, 0.3);
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .form-input:focus {
+            border-color: var(--cartier-gold);
+            box-shadow: 0 0 15px rgba(183, 147, 75, 0.2);
+            transform: translateY(-2px);
+            outline: none;
+        }
+
+        .form-input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .form-label {
+            color: var(--cartier-gold);
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(45deg, #B7934B, #D4AF37);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .submit-btn::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 60%);
+            transform: scale(0);
+            transition: transform 0.6s ease-out;
+        }
+
+        .submit-btn:hover::after {
+            transform: scale(1);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(183, 147, 75, 0.4);
+        }
+
+        .luxury-element {
+            position: fixed;
+            pointer-events: none;
+            z-index: -1;
+            opacity: 0.4;
+            animation: float 6s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+
+        @keyframes slideIn {
+            from { 
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to { 
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+    </style>
+</head>
+
+<body class="min-h-screen py-12">
+    <!-- Decorative Elements -->
+    <div class="fixed w-full h-full top-0 left-0 pointer-events-none z-[-1]">
+        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&q=80" 
+             class="luxury-element w-32 h-32 top-[10%] right-[15%] rounded-full object-cover">
+        <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80" 
+             class="luxury-element w-40 h-40 bottom-[20%] left-[10%] rounded-full object-cover"
+             style="animation-delay: 1s">
+    </div>
+
+    <!-- Keeping original form structure -->
+    <div class="max-w-3xl mx-auto p-6">
+        <h1 class="contact-title text-3xl font-bold text-center mb-12">Contact Us</h1>
+        
+        <!-- Keeping original form action and method -->
+        <form action="/submit-contact" method="POST" class="contact-container p-8 rounded-lg shadow-lg">
+            <div class="mb-6">
+                <label for="name" class="form-label block mb-2">Full Name</label>
+                <input 
+                    type="text" 
+                    id="name" 
+                    name="name" 
+                    required 
+                    class="form-input w-full p-3 rounded-lg"
+                    placeholder="Enter your name"
+                >
+            </div>
+
+            <div class="mb-6">
+                <label for="email" class="form-label block mb-2">Email Address</label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    required 
+                    class="form-input w-full p-3 rounded-lg"
+                    placeholder="Enter your email"
+                >
+            </div>
+
+            <div class="mb-6">
+                <label for="message" class="form-label block mb-2">Your Message</label>
+                <textarea 
+                    id="message" 
+                    name="message" 
+                    required 
+                    rows="5" 
+                    class="form-input w-full p-3 rounded-lg resize-y"
+                    placeholder="Write your message here..."
+                ></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn w-full py-3 text-white font-semibold rounded-lg">
+                Send Message
+            </button>
+        </form>
+    </div>
+</body>
+
+</html> 
